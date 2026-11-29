@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="script.wiz" name="WiZ Control" version="1.0.7"
+<addon id="script.wiz" name="WiZ Control" version="1.0.8"
 	provider-name="Heckie">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0" />
@@ -19,6 +19,8 @@
 		<email></email>
 		<source>https://github.com/heckie75/kodi-addon-wiz</source>
 		<news>
+			v1.0.8 (2026-11-29)
+			- Reordered the control menu entries to prioritize Program and Scene actions
 			v1.0.7 (2026-11-07)
 			- Fixed phase shifts when devices join a running infinite program
 			v1.0.6 (2026-11-06)

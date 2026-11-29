@@ -1278,8 +1278,8 @@ class Program():
         },
         PROGRAM_WAKEUP: {
             _BEGIN: {"r": 0, "g": 0, "b": 0, "w": 0, "c": 0, "dimming": 10},
-            15: {"r": 255, "g": 31, "b": 31, "w": 0, "c": 0, "dimming": 15},
-            25: {"r": 255, "g": 31, "b": 31, "w": 0, "c": 7, "dimming": 15},
+            15: {"r": 255, "g": 31, "b": 31, "w": 0, "c": 0, "dimming": 10},
+            25: {"r": 255, "g": 31, "b": 31, "w": 0, "c": 7, "dimming": 10},
             30: {"sceneId": 9},
             60: {"r": 0, "g": 0, "b": 0, "w": 0, "dimming": 0},
             _END: {"state": False, "r": 0, "g": 0,

@@ -301,14 +301,13 @@ class Wizard():
         listitems: 'list[xbmcgui.ListItem]' = list()
         heading = " | ".join([item.getLabel() for item in listItemsForDevices])
 
-        listitems.append(getTurnOnListItem())
-        listitems.append(getTurnOffListItem())
+        listitems.append(getProgramListItem())
 
         if allBulbs:
-            listitems.append(getDimmingListItem())
             listitems.append(getSceneListItem())
-
-        listitems.append(getProgramListItem())
+            listitems.append(getDimmingListItem())
+        listitems.append(getTurnOffListItem())
+        listitems.append(getTurnOnListItem())
 
         if allBulbs:
             listitems.append(getTemperatureListItem())
